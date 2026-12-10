@@ -15,11 +15,11 @@ hero:
       link: /api-examples
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: The First Sentence
+    details: Where there is will there is a way
+  - title: The Second Sentence
+    details: Dead or alive
+  - title: The Third Sentence
+    details: Dont know what to say
 ---
 
