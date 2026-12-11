@@ -7,6 +7,9 @@ hero:
   text: "A VitePress Site"
   tagline: My great project tagline
   actions:
+    - theme: alt
+      text: 🎄 圣诞贺卡
+      link: https://my-site.1780281486.workers.dev/christmas/
     - theme: brand
       text: Markdown Examples
       link: /markdown-examples
