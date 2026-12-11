@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #2a103b 0%, #12061c 55%, #07020c 100%);
+    color: #fff0f6;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+#canvas-container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+.ui-layer{
+    position:fixed;
+    top:0;
+    left:0;
+    width: 100vw;
+    height: 100vh;
+    z-index:10;
+    pointer-events: none;
+}
+
+#music-btn{
+    position:absolute;
+    top:24px;
+    right: 24px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border:1px solid rgba(255,183,213,0.45);
+    background: rgba(255,183,213,0.14);
+    backdrop-filter: blur(8px);
+    color:#ffd6e7;
+    font-size:14px;
+    cursor:pointer;
+    pointer-events: auto;
+    transition: all 0.25s ease;
+}
+
+#music-btn:hover{
+    background:rgba(255,105,180,0.3);
+    box-shadow: 0 0 16px rgba(255,105,180,0.55);
+}
+
+.card{
+    position: absolute;
+    bottom: 36px;
+    left:50%;
+    transform: translateX(-50%);
+    max-width: 90vw;
+    padding: 20px 36px;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid rgba(255,183,213,0.35);
+    background: rgba(255,183,213,0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(255,105,180,0.2);
+    pointer-events: auto;
+}
+
+.card h1{
+    font-size: 28px;
+    color:#ffb7d5;
+    text-shadow: 0 0 14px rgba(255,105,180,0.7);
+    margin-bottom:8px;
+}
+
+.card p{
+    font-size:15px;
+    color:#f3e8ff;
+    letter-spacing:1px;
+}
